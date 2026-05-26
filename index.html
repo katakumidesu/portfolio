@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Katakumi — Designing intelligent digital experiences. Full-stack engineer portfolio." />
+  <title>Katakumi | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Mobile menu overlay -->
+  <div id="nav-overlay" class="nav-overlay hidden" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" data-nav="hero" aria-label="Katakumi home">
+        <img class="logo__icon" src="images/twice-logo.png" alt="TWICE logo" width="32" height="32" />
+        <span class="logo__text">Alec Jude Jaraula</span>
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link" data-nav="about">About</a></li>
+          <li><a href="#skills" class="nav__link" data-nav="skills">Skills</a></li>
+          <li><a href="#projects" class="nav__link" data-nav="projects">Projects</a></li>
+          <li><a href="#credentials" class="nav__link" data-nav="credentials">Credentials</a></li>
+          <li><a href="#contact" class="nav__link" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#projects" class="btn btn--outline btn--sm header__cta hidden-mobile" data-nav="projects">View My Work</a>
+
+      <button type="button" class="hamburger" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="hero" class="section section--hero view-section" data-section="hero">
+      <div class="container hero">
+        <div class="hero__content">
+          <span class="badge">
+            <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+            Available for New Projects
+          </span>
+          <h1 class="hero__title">
+            Creating <span class="text-accent">Smart</span> & Seamless Digital Experiences.
+          </h1>
+          <p class="hero__subtitle">
+            A full-stack developer focused on developing efficient web applications with clean design, modern functionality, and user-centered experiences.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary" data-nav="projects">View My Work</a>
+            <a href="#contact" class="btn btn--secondary" data-nav="contact">Let's Chat</a>
+          </div>
+          <div class="social-row social-row--hero" id="hero-socials">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__glow hero__glow--tr" aria-hidden="true"></div>
+          <div class="hero__glow hero__glow--bl" aria-hidden="true"></div>
+          <div class="hero__image-wrap">
+            <img
+              src="images/patokdnegrowww.png"
+              class="hero__image"
+              width="480"
+              height="600"
+              loading="eager"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section--about view-section" data-section="about">
+      <div class="container about">
+        <div class="about__visual">
+          <img
+            src="images/05765246c57e2c71d4542222af579238.jpg"
+            class="about__image"
+            width="560"
+            height="400"
+            loading="lazy"
+          />
+        </div>
+        <div class="about__content">
+          <div class="section-label">
+            <span class="section-label__line" aria-hidden="true"></span>
+            <span class="section-label__text">About Me</span>
+          </div>
+          <h2 class="section-title">Dedicated developer creating smooth and engaging digital experiences.</h2>
+          <p class="about__text">
+            As an IT student and aspiring full-stack developer, I enjoy creating clean and user-friendly digital experiences. I focus on UI/UX design and modern web technologies to turn ideas into functional and interactive applications.
+          </p>
+          <hr class="about__divider" />
+          <div class="about__stats" id="about-stats">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section id="skills" class="section section--capabilities view-section" data-section="skills">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="section-label section-label--center">
+            <span class="section-label__line" aria-hidden="true"></span>
+            <span class="section-label__text">Capabilities</span>
+          </div>
+          <h2 class="section-title section-title--center">My technical toolkit.</h2>
+        </div>
+        <div class="capabilities-grid" id="capabilities-grid" role="list">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="projects" class="section section--portfolio view-section" data-section="projects">
+      <div class="container">
+        <div class="portfolio-header">
+          <div class="portfolio-header__text">
+            <div class="section-label">
+              <span class="section-label__line" aria-hidden="true"></span>
+              <span class="section-label__text">Portfolio</span>
+            </div>
+            <h2 class="section-title">Selected Works.</h2>
+            <p class="portfolio-header__desc">
+              A collection of digital products where design meets technical excellence.
+            </p>
+          </div>
+          <div class="filter-tabs" id="portfolio-filters" role="tablist" aria-label="Filter projects">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+        <div class="projects-grid" id="projects-grid" role="list">
+          <!-- Rendered by JS -->
+        </div>
+        <div class="portfolio-footer">
+          <button type="button" class="btn btn--outline btn--load-more" id="load-more-btn">
+            Load More Projects
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Credentials -->
+    <section id="credentials" class="section section--credentials view-section" data-section="credentials">
+      <div class="container">
+        <div class="section-label">
+          <span class="section-label__line" aria-hidden="true"></span>
+          <span class="section-label__text">Credentials</span>
+        </div>
+        <h2 class="section-title">Certificates</h2>
+        <div class="credentials-grid" id="credentials-grid" role="list">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section--contact view-section" data-section="contact">
+      <div class="container contact">
+        <div class="contact__info">
+          <div class="section-header section-header--center">
+            <div class="section-label section-label--center">
+              <span class="section-label__line" aria-hidden="true"></span>
+              <span class="section-label__text">Get in Touch</span>
+            </div>
+            <h2 class="section-title section-title--center">Let's build something extraordinary.</h2>
+          </div>
+          <p class="contact__desc">
+            I'm currently available for freelance projects and collaborations. Whether you have a detailed brief or just a spark of an idea, I'd love to hear from you.
+          </p>
+          <div class="contact__cards">
+          <div class="info-card">
+            <div class="info-card__icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+            <div class="info-card__body">
+              <h3 class="info-card__title">Send an Email</h3>
+              <p class="info-card__subtitle">I usually respond within 24 hours.</p>
+              <a href="mailto:alec321x@gmail.com" class="info-card__link">alec321x@gmail.com</a>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-card__icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></div>
+            <div class="info-card__body">
+              <h3 class="info-card__title">Social Network</h3>
+              <p class="info-card__subtitle">Connect with me for professional updates.</p>
+              <div class="social-row" id="contact-socials">
+                <!-- Rendered by JS -->
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#hero" class="logo logo--footer" data-nav="hero">
+          <img class="logo__icon" src="images/twice-logo.png" alt="TWICE logo" width="32" height="32" />
+          <span class="logo__text logo__text--accent">Alec Jude Jaraula</span>
+        </a>
+        <p class="footer__tagline">
+          Designing intelligent digital experiences with a focus on minimalism and technical precision.
+        </p>
+        <div class="social-row social-row--footer" id="footer-socials">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+      <div class="footer__nav">
+        <h3 class="footer__heading">Navigation</h3>
+        <ul class="footer__links" id="footer-nav-links">
+          <!-- Rendered by JS -->
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h3 class="footer__heading">Contact</h3>
+        <div class="email-pill" id="email-pill">
+          <i class="fa-solid fa-envelope email-pill__icon" aria-hidden="true"></i>
+          <span class="email-pill__text">alec321x@gmail.com</span>
+          <button type="button" class="email-pill__copy" id="copy-email-btn" aria-label="Copy email to clipboard">
+            <i class="fa-regular fa-copy" aria-hidden="true"></i>
+          </button>
+        </div>
+        <p class="footer__copyright">© 2026 KATAKUMI. ALL RIGHTS RESERVED.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project detail modal -->
+  <div id="project-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel">
+      <button type="button" class="modal__close" data-close-modal aria-label="Close dialog">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="modal__content" id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
